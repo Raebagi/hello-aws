@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: post-application
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/aws_test
+    username: localhost
+    password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
